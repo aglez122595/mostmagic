@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Correspondencia de Hogwarts 🦉</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fuente mágica para el botón -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Efecto de destello mágico (oculto por defecto) -->
+  <div id="destello-magico"></div>
+
+  <!-- PANTALLA 1: EL SOBRE -->
+  <div id="pantalla-sobre" class="pantalla activa">
+    <img src="sobre.jpg" alt="Sobre de Hogwarts" class="imagen-fondo">
+    
+    <!-- Botón invisible justo encima del sello de cera -->
+    <button id="btn-sello" class="boton-sello" title="Abrir carta"></button>
+  </div>
+
+  <!-- PANTALLA 2: LA CARTA -->
+  <div id="pantalla-carta" class="pantalla">
+    <img src="carta.jpg" alt="Carta de Hogwarts" class="imagen-fondo">
+    
+    <!-- Botón para aceptar la misión -->
+    <button id="btn-aceptar" class="btn-magico">Aceptar Misión</button>
+  </div>
+
+  <!-- PANTALLA 3: LA PROMESA -->
+  <div id="pantalla-promesa" class="pantalla">
+    <img src="promesa.jpg" alt="Juramento Slytherin" class="imagen-fondo">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
